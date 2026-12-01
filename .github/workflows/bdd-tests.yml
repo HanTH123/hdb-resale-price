@@ -18,8 +18,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-  schedule:
-    - cron: "30 19 * * *"   # 03:30 SGT daily (UTC+8), after the 03:00 sync Timer
+  #schedule:
+  #  - cron: "30 19 * * *"   # 03:30 SGT daily (UTC+8), after the 03:00 sync Timer
   workflow_dispatch:
     inputs:
       include_contract:
